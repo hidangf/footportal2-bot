@@ -268,7 +268,11 @@
     "queue/20261125-061703-02.json",
     "queue/20261125-061703-03.json",
     "queue/20261127-122159-01.json",
-    "queue/20261127-122159-02.json"
+    "queue/20261127-122159-02.json",
+    "queue/20261130-212115-01.json",
+    "queue/20261130-212115-02.json",
+    "queue/20261130-212115-03.json",
+    "queue/20261130-212115-04.json"
   ],
   "sent_urls": [
     "https://www.sport.ru/football/lokomotiv-i-zenit-obyyavili-startovye-sostavy-na-match-22-go-tura-rpl/article546960",
@@ -539,7 +543,12 @@
     "https://www.sports.ru/football/1117446889-manchester-siti-primet-napoli-v-5-m-ture-obshhego-etapa-ligi-chempiono.html",
     "https://www.sports.ru/football/1117447338-milan-predlagaet-rabo-novyj-kontrakt-do-2030-goda-xavbek-xochet-prodli.html",
     "https://www.sports.ru/football/1117449894-pachuka-gvadalaxara-startovye-sostavy-komand-na-match-vysshej-ligi-27-.html",
-    "https://www.sports.ru/football/1117449924-leon-krus-asul-startovye-sostavy-komand-na-match-vysshej-ligi-27-noyab.html"
+    "https://www.sports.ru/football/1117449924-leon-krus-asul-startovye-sostavy-komand-na-match-vysshej-ligi-27-noyab.html",
+    "https://www.sport.ru/football/djanashiya-ubejden-chto-lokomotivu-nujno-usilenie/article664982",
+    "https://www.sport.ru/football/semin-otvetil-kto-luchshiy-vratar-tsska-torop-ili-borisko/article664970",
+    "https://www.sports.ru/hockey/1117453558-ska-pomestil-chebykina-v-spisok-otkazov-napadayushhij-sygral-4-matcha-.html"
   ],
-  "sent_commentary_keys": []
+  "sent_commentary_keys": [
+    "ivan-vyatkin::https://www.sport.ru/football/semin-otvetil-kto-luchshiy-vratar-tsska-torop-ili-borisko/article664970"
+  ]
 }
