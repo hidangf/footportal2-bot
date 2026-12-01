@@ -276,7 +276,10 @@
     "queue/20261201-001422-01.json",
     "queue/20261201-001422-02.json",
     "queue/20261201-001422-03.json",
-    "queue/20261201-001422-04.json"
+    "queue/20261201-001422-04.json",
+    "queue/20261201-031816-01.json",
+    "queue/20261201-031816-02.json",
+    "queue/20261201-031816-03.json"
   ],
   "sent_urls": [
     "https://www.sport.ru/football/lokomotiv-i-zenit-obyyavili-startovye-sostavy-na-match-22-go-tura-rpl/article546960",
@@ -553,7 +556,10 @@
     "https://www.sports.ru/hockey/1117453558-ska-pomestil-chebykina-v-spisok-otkazov-napadayushhij-sygral-4-matcha-.html",
     "https://www.sports.ru/football/1117453984-grishin-o-borisko-grubyx-oshibok-net-krome-gola-v-matche-s-axmatom-mak.html",
     "https://www.sports.ru/football/1117453842-bajer-i-maza-prodlili-kontrakt-do-2031-goda-bez-otstupnyx-xavbek-inter.html",
-    "https://www.sports.ru/hockey/1117453602-kejn-debyutiruet-za-sibir-v-matche-s-metallurgom-forvard-vyjdet-v-perv.html"
+    "https://www.sports.ru/hockey/1117453602-kejn-debyutiruet-za-sibir-v-matche-s-metallurgom-forvard-vyjdet-v-perv.html",
+    "https://www.sports.ru/football/1117454166-pochettino-o-taktike-myu-propushhennye-goly-napryamuyu-ot-stilya-ne-za.html",
+    "https://www.sports.ru/football/1117454153-lapochkin-o-ruke-klejtona-v-matche-so-spartakom-ni-o-kakom-penalti-gov.html",
+    "https://www.sports.ru/hockey/1117454067-shanxaj-pobedil-czska-54-ot-upustiv-04-po-xodu-matcha.html"
   ],
   "sent_commentary_keys": [
     "ivan-vyatkin::https://www.sport.ru/football/semin-otvetil-kto-luchshiy-vratar-tsska-torop-ili-borisko/article664970",
